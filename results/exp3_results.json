@@ -1,0 +1,52 @@
+{
+  "numpy_format": {
+    "input_format": "numpy",
+    "random_state": 0,
+    "test_size": 0.25,
+    "n_total": 150,
+    "n_train": 112,
+    "n_test": 38,
+    "n_features": 4,
+    "y_dtype_info": "int64",
+    "deterministic": true,
+    "train_plus_test_equals_total": true,
+    "y_train_len_matches_x_train": true,
+    "y_test_len_matches_x_test": true
+  },
+  "pandas_format": {
+    "input_format": "pandas",
+    "random_state": 0,
+    "test_size": 0.25,
+    "n_total": 150,
+    "n_train": 112,
+    "n_test": 38,
+    "n_features": 4,
+    "y_dtype_info": "int64",
+    "deterministic": true,
+    "train_plus_test_equals_total": true,
+    "y_train_len_matches_x_train": true,
+    "y_test_len_matches_x_test": true
+  },
+  "exp1_aligned_random_state_32": {
+    "input_format": "numpy",
+    "random_state": 32,
+    "test_size": 0.25,
+    "n_total": 150,
+    "n_train": 112,
+    "n_test": 38,
+    "n_features": 4,
+    "y_dtype_info": "int64",
+    "deterministic": true,
+    "train_plus_test_equals_total": true,
+    "y_train_len_matches_x_train": true,
+    "y_test_len_matches_x_test": true
+  },
+  "ocr_assumptions": {
+    "random_state_standalone": "OCR suggests random_state=0 for standalone split snippet.",
+    "random_state_end_to_end": "OCR suggests random_state=32 for end-to-end example.",
+    "test_size": "test_size not clearly specified in OCR; sklearn default (0.25) used.",
+    "train_test_split_name": "OCR corruption 'train_best_split' resolved to 'train_test_split'.",
+    "model_selection_module": "OCR corruption 'model_selection->model_selection' confirmed as sklearn.model_selection."
+  },
+  "sklearn_version": "1.5.1"
+}

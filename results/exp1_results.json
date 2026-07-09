@@ -1,0 +1,39 @@
+{
+  "primary": {
+    "accuracy": 0.9736842105263158,
+    "n_train": 112,
+    "n_test": 38,
+    "n_features": 4,
+    "random_state": 32,
+    "test_size": 0.25,
+    "scaler_type": "StandardScaler",
+    "classifier_settings": {
+      "type": "KNeighborsClassifier",
+      "n_neighbors": 5
+    },
+    "feature_mode": "all_features"
+  },
+  "alternative_random_state_0": {
+    "accuracy": 0.9736842105263158,
+    "n_train": 112,
+    "n_test": 38,
+    "n_features": 4,
+    "random_state": 0,
+    "test_size": 0.25,
+    "scaler_type": "StandardScaler",
+    "classifier_settings": {
+      "type": "KNeighborsClassifier",
+      "n_neighbors": 5
+    },
+    "feature_mode": "all_features"
+  },
+  "determinism_check": true,
+  "ocr_assumptions": {
+    "random_state": "OCR text suggests random_state=32 in main snippet; used as default.",
+    "feature_mode": "OCR source ambiguous on feature subset; default='all_features' uses all 4 Iris features.",
+    "classifier": "OCR-corrupted classifier name resolved to KNeighborsClassifier(n_neighbors=5).",
+    "n_neighbors": "n_neighbors=5 is high-confidence from OCR document.",
+    "scaler": "StandardScaler identified from OCR context."
+  },
+  "sklearn_version": "1.5.1"
+}
